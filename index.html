@@ -1,0 +1,76 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Александра Булгакова | Консалтинг для бань</title>
+<link rel="stylesheet" href="site.css"><body class="home"><header><span class="name">Александра Булгакова</span><nav><a href="#start">С чего начать</a><a href="#me">Обо мне</a><a href="#calc">Как я считаю</a><a href="#diag">Контакты</a></nav></header>
+<main>
+<div class="night">
+<div class="headline"><div class="by">Консалтинг для бань · 15 лет в отрасли</div>
+<h1>Вы можете владеть своим бизнесом, или он может <i>владеть</i> вами.</h1>
+
+<p>Помогу найти потери в бане или проверить расчёт до стройки.</p>
+
+<a href="#diag" class="cta">Бесплатный разбор · 60 минут</a></div>
+<h2 class="maptitle">Банные комплексы и СПА России</h2><div class="sky"><canvas aria-label="Ночная земля с огнями городов"></canvas></div>
+<div class="controls">
+<label for="travel">Проведите и зажгите карту</label>
+<input type="range" min="0" max="100" value="19" id="travel">
+<div id="question" hidden><h3>Где на этой карте ваш объект?</h3>
+<div class="picks"><button>Открываю баню</button><button>Баня уже работает</button></div></div>
+<div id="answer" hidden aria-live="polite"><a></a><button>Изменить выбор</button></div>
+<small>Расположение огней условное</small>
+</div></div>
+<section class="practice split" id="me"><img src="portrait.jpg" alt="Александра Булгакова"><div><div class="tag">Обо мне</div><h3>Александра Булгакова</h3><p>Операционный директор с квалификацией CFO. 15 лет в банях, отелях и ресторанах.</p><h2>Практик, <i>а не теоретик</i></h2><p>Я сама открывала объекты и каждый день отвечала за смену, бюджет и гостей. Поэтому смотрю на баню сразу с двух сторон: как она работает и сколько приносит.</p><button aria-pressed="true">Взгляд операционного директора</button><p>Смотрю, когда простаивает парная. Сколько сеансов в будни смена может принять без очередей и спешки?</p>
+<button aria-pressed="false">Взгляд финансиста</button><p>Считаю выручку от этих сеансов. Вычитаю расходы на смену и каждый визит. Что останется в прибыли?</p>
+<a href="#calc" class="go">Проверим, стоит ли заполнять будни</a></div>
+<div class="history">
+<a href="otkryt.html"><span class="go">Открывала с нуля</span><h3>«Усадьба Гребнево»</h3><p>Дома для отдыха, ресторан и банкет-холл. Концепция, подрядчики, документы, команда.</p><h3>Фуд-корт Tasty Food</h3><p>От концепции и закупки оборудования до обученной команды и доставки.</p></a>
+<a href="razvitie.html"><span class="go">Управляю и управляла</span><h3>Банный курорт «Гуси-Лебеди»</h3><p>Ногинск. Бани, ресторан и отель. Сейчас я здесь операционный директор.</p><h3>Рестораны сети отелей Continental</h3><p>2 ресторана, сеть из 3 отелей.</p></a>
+</div></section>
+
+
+<section class="routes" id="start"><a href="otkryt.html"><span class="tag">Запуск</span><h3>Открываю с нуля</h3><p>Какой формат выбрать и сколько гостей нужно, чтобы вернуть вложения?</p><span class="go">Проверить мой проект</span></a>
+<a href="razvitie.html"><span class="tag">Действующая баня</span><h3>Развиваю и масштабирую</h3><p>Где теряется прибыль и стоит ли открывать второй объект?</p><span class="go">Разобрать мой комплекс</span></a></section>
+<section id="calc"><div class="row"><div><h2>Как я считаю</h2><strong>Условный пример, не результат клиента</strong></div><div class="tabs"><button aria-pressed="true">Как сейчас</button><button aria-pressed="false">Если заполнить будни</button></div></div>
+<noscript><p>За четыре недели продано 144 сеанса. Если добавить по два сеанса в каждый будний день, выручка составит 920 000 ₽, расходы 584 000 ₽, прибыль 336 000 ₽.</p><style>.board>div:not(:first-child),.tabs{display:none}</style></noscript><div class="board">
+<div><h3>Прибыль за месяц</h3><div id="profit" class="big">176 000 ₽</div><p id="math">720 000 ₽ выручки минус 544 000 ₽ расходов</p><span id="note">36 сеансов в неделю. В будни есть свободные часы.</span></div>
+<div><h3>Загрузка по дням недели</h3><div class="bars"></div></div>
+<div><h3>Выручка и расходы</h3><span class="series">Выручка</span> / <span class="series expense">расходы</span> <span class="period">с начала месяца, тыс. ₽</span><svg class="lines" viewBox="0 0 400 150" preserveAspectRatio="none"><path d="M0 145H400 M0 75H400 M0 5H400" stroke="#BDA889"/><g fill="none" stroke-width="3"><path id="sales" stroke="#1F3A30"/><path id="cost" stroke="#5E1420"/></g></svg><div class="weeks"></div></div>
+<div><h3>Расходы за месяц, тыс. ₽</h3><div class="row"><svg class="ring" viewBox="0 0 100 100"></svg><div class="legend"></div></div></div>
+</div><small>В условном месяце 4 недели. В день доступно 10 сеансов по 5 000 ₽. На каждый проданный сеанс уходит 1 000 ₽. Состав смены не меняется.</small></section>
+<section class="split"><div><h2>Что вы получите <i>на руки</i></h2><p>В отчёте покажу, что проверить, сколько стоит решение и как понять, сработало ли оно.</p></div><div class="paper"><div class="tag">Образец отчёта · 01</div><h3>Ещё два сеанса в будни</h3><p>Проверить, сможет ли смена принять ещё по два сеанса с понедельника по пятницу.</p><div class="row">За четыре недели<b>40 сеансов</b></div><div class="row">Выручка<b>200 000 ₽</b></div><div class="row">Расходы<b>40 000 ₽</b></div><div class="row">К прибыли<b>160 000 ₽</b></div><p>Если понадобится усилить смену, вычесть из этой суммы доплату сотрудникам.</p></div></section>
+<section class="tint"><div class="split"><div><h2>Как строится работа</h2><ol><li><b>Диагностика.</b> 60&nbsp;минут, бесплатно. Разбираем задачу и решаем, какие данные нужны.</li><li><b>Предложение.</b> До начала работы запишем в договоре, что я сделаю, к какому сроку и сколько это будет стоить.</li><li><b>Разбор и&nbsp;план.</b> Проверяю цифры и&nbsp;объект, показываю решения с&nbsp;расчётом.</li><li><b>Внедрение.</b> Работаю с&nbsp;вашей командой и&nbsp;показываю, что сделано.</li></ol></div><div><h2>С&nbsp;чего начинаем</h2>
+<p>С&nbsp;бесплатного разговора на&nbsp;60&nbsp;минут. За&nbsp;это время мы:</p>
+<ul><li>выберем одну главную проблему</li><li>решим, какой показатель проверить первым</li><li>составим список данных для&nbsp;расчёта</li></ul>
+<p style="margin-top:14px">Полный расчёт и&nbsp;проверка объекта входят в&nbsp;платную работу.</p>
+<p>Разбор и&nbsp;проекты веду сама. <a class="about-link" href="#me">Обо&nbsp;мне</a></p></div></div></section>
+<section class="g"><div class="w"><h2>Частые вопросы</h2><details><summary>Что подготовить к&nbsp;разговору?</summary><p>Ничего обязательного. Если под&nbsp;рукой есть выручка, расходы и&nbsp;загрузка за&nbsp;три месяца или&nbsp;адрес участка и&nbsp;бюджет, разговор будет точнее.</p></details><details><summary>Можно прийти без&nbsp;отчётов?</summary><p>Да. Тогда за&nbsp;первый разговор решим, какие цифры собрать и&nbsp;где их взять.</p></details><details><summary>С&nbsp;какого момента работа платная?</summary><p>После того как вы согласуете состав работ, срок и&nbsp;цену и&nbsp;мы подпишем договор. Диагностика ни&nbsp;к&nbsp;чему не&nbsp;обязывает.</p></details>
+</div></section><section id="diag" class="tint"><div class="split"><div><h2>Бесплатная диагностика, 60&nbsp;минут</h2><p>Расскажите, что происходит с&nbsp;объектом. Разберём цифры, которые у&nbsp;вас уже есть, и&nbsp;я скажу, с&nbsp;чего начала&nbsp;бы.</p><p>Удобнее написать сразу: <a href="https://t.me/aleksandra_bulgakova">Telegram</a> или&nbsp;<a href="tel:+79261800352">+7&nbsp;926&nbsp;180 0352</a>.</p></div><form onsubmit="event.preventDefault();this.querySelector('output').textContent='Поля заполнены. В эскизе запись не отправлена.'"><label>Как к&nbsp;вам обращаться<input name="n" autocomplete="name" required></label><label>Телефон или&nbsp;Telegram<input name="p" required></label><label>Что за&nbsp;объект<select><option>Баня или&nbsp;банный комплекс<option>SPA<option>Отель, гостиница<option>Ресторан<option>Пока только идея</select></label><label>Что происходит сейчас<textarea rows="3"></textarea></label><label class="c"><input type="checkbox" required><span>Согласен на&nbsp;обработку персональных данных по&nbsp;политике конфиденциальности</span></label><small>Это эскиз. Данные не отправляются.</small><button class="cta">Записаться на&nbsp;диагностику</button><output></output></form></div></section></main><footer><span class="name">Александра Булгакова</span><a href="tel:+79261800352">+7 926 180 0352</a><a href="https://t.me/aleksandra_bulgakova">Telegram @aleksandra_bulgakova</a><a href="mailto:info@aleksandra-bulgakova.ru">info@aleksandra-bulgakova.ru</a></footer>
+<script>
+const all=q=>[...document.querySelectorAll(q)],one=q=>document.querySelector(q)
+function group(q,fn){const btn=all(q+' button');btn.forEach((b,i)=>b.onclick=()=>{btn.forEach(a=>a.setAttribute('aria-pressed',a===b));fn(i)})}
+
+all('.door').forEach(a=>a.onclick=()=>one('select').selectedIndex=+a.dataset.choice)
+function role(i){all('.practice button+p').forEach((p,j)=>p.hidden=i!==j);}
+role(0);group('.practice',role)
+const days=['Пн','Вт','Ср','Чт','Пт','Сб','Вс'],money=n=>Math.round(n*1000).toLocaleString('ru-RU')+' ₽'
+one('.bars').innerHTML=days.map(d=>'<div><span></span><b></b>'+d+'</div>').join('')
+one('.weeks').innerHTML=days.slice(0,4).map((d,i)=>'<span>'+(i+1)+' нед.<br><span></span><br><b></b></span>').join('')
+one('.ring').innerHTML=['#5E1420','#1F3A30','#819F8C'].map(c=>'<circle cx="50" cy="50" r="41" fill="none" stroke-width="13" stroke="'+c+'" pathLength="100"/>').join('')
+function draw(x,k=1){
+const load=[3,3,4,4,6,8,8].map((n,j)=>n+(j<5?2*x:0)),count=load.reduce((a,b)=>a+b)*4,r=count*5,c=400+count
+one('#profit').textContent=money((r-c)*k)
+one('#math').textContent=money(r)+' выручки минус '+money(c)+' расходов'
+one('#note').textContent=x>.5?'46 сеансов в неделю. При тех же сменах остаётся ещё 160 000 ₽ в месяц.':'36 сеансов в неделю. В будни есть свободные часы.'
+all('.bars div').forEach((el,j)=>{el.firstChild.textContent=Math.round(load[j]*10)+'%';el.children[1].style.height=load[j]*13*k+'px'})
+;[r,c].forEach((n,j)=>{const p=one(j?'#cost':'#sales');p.setAttribute('d','M50 '+(145-n*.035)+' L350 '+(145-n*.14));p.setAttribute('pathLength',100);p.style.strokeDasharray=j?Array.from({length:16},(_,i)=>Math.max(0,Math.min(4,100*k-i*6.25))+' 2.25').join(' '):k*100+' 101'})
+all('.weeks>span').forEach((el,j)=>{el.querySelector('span').textContent=Math.round(r*(j+1)/4);el.querySelector('b').textContent=Math.round(c*(j+1)/4)})
+let offset=0
+all('.ring circle').forEach((el,j)=>{let size=[240,160,count][j]*100/c;el.setAttribute('stroke-dasharray',size*k+' 101');el.setAttribute('stroke-dashoffset',-offset*k);offset+=size})
+one('.legend').innerHTML=['Смены','Аренда','Сеансы','Всего'].map((s,j)=>'<div style="color:'+['var(--c)','inherit','var(--s)','inherit'][j]+'">'+s+'<b>'+Math.round([240,160,count,c][j])+'</b></div>').join('')
+}
+let frame,pos=0,seen=false
+function animate(end,initial=false){
+cancelAnimationFrame(frame);const start=performance.now(),from=pos;seen=true
+function tick(t){let p=matchMedia('(prefers-reduced-motion: reduce)').matches?1:1-(1-Math.min(1,Math.max(0,t-start)/1200))**3;pos=from+(end-from)*p;draw(pos,initial?p:1);if(p<1)frame=requestAnimationFrame(tick)}
+tick(start)}
+draw(0);group('#calc',i=>animate(i))
+new IntersectionObserver(([e],o)=>{if(e.isIntersecting){if(!seen)animate(0,true);o.disconnect()}}).observe(one('.board'))
+</script><script src="night.js"></script></html>
